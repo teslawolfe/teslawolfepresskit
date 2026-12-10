@@ -250,3 +250,11 @@ footer{background:#0A0D0F;color:#8E9592;text-align:center;padding:28px 20px;font
 footer a{color:var(--turquoise);text-decoration:none;}
 
 @media (prefers-reduced-motion: reduce){ *{transition:none !important;} html{scroll-behavior:auto;} }
+
+/* Press kit QR code */
+.qr-share{display:flex;align-items:center;gap:22px;margin:30px 0 0;flex-wrap:wrap;}
+.qr-share img{width:132px;height:132px;padding:8px;background:#fff;border:1px solid var(--gold-soft);display:block;}
+.qr-label{font-family:var(--sans);font-weight:600;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-soft);margin:0 0 6px;}
+.qr-url{font-family:var(--sans);font-size:14px;margin:0 0 10px;}
+.qr-dl{font-family:var(--sans);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--turquoise);text-decoration:none;}
+.qr-dl:hover{text-decoration:underline;}
